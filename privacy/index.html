@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Privacy Policy — Lumen AI</title>
+<meta name="description" content="Lumen AI privacy policy. Audio recordings and transcripts stay on your device. We don't collect, sell, or share your meeting data." />
+<style>
+  :root { --midnight:#070D1A; --blue:#2B5CE6; --gold:#EDB430; --ink:#0F172A; --steel:#64748B; --chalk:#F5F7FA; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--chalk); color: var(--ink); font: 16px/1.65 -apple-system, BlinkMacSystemFont, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 4rem 1.5rem; }
+  .brand { font-weight: 800; font-size: 1.5rem; margin-bottom: 2rem; }
+  .brand a { color: var(--ink); text-decoration: none; }
+  .brand .ai { color: var(--gold); }
+  h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); margin: 0 0 0.5rem; letter-spacing: -0.01em; }
+  .updated { color: var(--steel); font-size: 0.9rem; margin: 0 0 2.5rem; }
+  h2 { font-size: 1.25rem; margin: 2.5rem 0 0.75rem; }
+  p, li { color: #2c2c2c; }
+  ul { padding-left: 1.5rem; }
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.92rem; }
+  th, td { padding: 0.65rem 0.75rem; text-align: left; border-bottom: 1px solid rgba(0,0,0,0.08); vertical-align: top; }
+  th { background: #fff; }
+  code { background: rgba(0,0,0,0.06); padding: 0.1rem 0.4rem; border-radius: 4px; font-size: 0.9em; }
+  footer { border-top: 1px solid rgba(0,0,0,0.08); margin-top: 4rem; padding-top: 2rem; text-align: center; color: var(--steel); font-size: 0.9rem; }
+  footer a { color: var(--ink); text-decoration: none; margin: 0 0.75rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><a href="/">Lumen<span class="ai">AI</span></a></div>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: May 25, 2026 · Applies to Lumen AI v1.0 on iOS and Android</p>
+
+  <h2>The short version</h2>
+  <p><strong>Your audio recordings and transcripts stay on your device.</strong> Lumen has no servers for your meeting data. Transcription, summarization, action-item extraction, and follow-up email drafting all happen locally on your phone via on-device AI models. We do not collect, sell, share, or fingerprint your meeting content. We have nothing to lose, leak, or hand over.</p>
+
+  <p>The one exception is your subscription status, which is processed by Apple or Google and relayed through RevenueCat strictly so the app knows whether you have Pro features unlocked. Details below.</p>
+
+  <h2>What we collect — and don't collect</h2>
+
+  <table>
+    <thead>
+      <tr><th>Category</th><th>Collected?</th><th>Notes</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Audio recordings</td><td>No</td><td>Recordings are saved to your device's local storage. They are processed by on-device Whisper transcription and then automatically deleted within 30 minutes. No copy is transmitted off your device at any point.</td></tr>
+      <tr><td>Meeting transcripts</td><td>No (off-device)</td><td>Transcripts and summaries are stored locally in encrypted on-device storage. They are never uploaded, never indexed by us, and never seen by anyone other than you.</td></tr>
+      <tr><td>Client names, contacts, notes</td><td>No</td><td>The client list, business cards you scan, and any notes you add are stored locally. We don't sync them to a cloud.</td></tr>
+      <tr><td>Calendar data</td><td>No</td><td>If you grant calendar permission, Lumen reads your upcoming events only to surface pre-meeting context. The data never leaves your device.</td></tr>
+      <tr><td>Photos</td><td>No</td><td>Photo library access is requested only when you choose to import an existing business card image. The image is processed on-device and not retained.</td></tr>
+      <tr><td>Location</td><td>No</td><td>Lumen never requests or accesses your location.</td></tr>
+      <tr><td>Usage analytics</td><td>No</td><td>No event tracking is enabled in v1.0. No third-party analytics SDK is installed.</td></tr>
+      <tr><td>Crash diagnostics</td><td>No</td><td>No crash reporting SDK is installed in v1.0. Crash logs are visible only to you via the in-app error log.</td></tr>
+      <tr><td>Advertising identifiers</td><td>No</td><td>Lumen shows no ads and does not request the Apple IDFA or Google AAID.</td></tr>
+      <tr><td>Anonymous subscription identifier</td><td>Yes</td><td>RevenueCat receives a random anonymous ID per install and your subscription tier (monthly / annual / none) so the app can unlock Pro features. Never linked to your name, email, or any personal data.</td></tr>
+      <tr><td>Purchase receipt</td><td>Yes</td><td>Apple App Store and Google Play receive payment from you and send a receipt to RevenueCat. We receive only the entitlement status. We never see your payment method, billing address, or other financial details.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>On-device AI</h2>
+  <p>Lumen uses two on-device AI models:</p>
+  <ul>
+    <li><strong>Whisper</strong> (OpenAI's open-source speech recognition model) for transcription. Runs locally via the whisper.rn library on your phone's CPU/GPU. Audio is processed in memory and never transmitted.</li>
+    <li><strong>Llama</strong> (Meta's open-source language model) for summarization, action item extraction, and follow-up email generation. Runs locally via the llama.rn library. The model file is downloaded once on first launch and stored in your app's sandbox.</li>
+  </ul>
+  <p>Neither model communicates with a server during inference. Your meeting content is never sent to OpenAI, Meta, or any other party. We can verify this by inspecting the network behavior of the app — and so can you, with any network monitoring tool.</p>
+
+  <h2>Third-party services</h2>
+  <p>Lumen uses one third-party service for billing:</p>
+  <ul>
+    <li><strong>RevenueCat</strong> — handles subscription receipts and entitlement validation. Receives only the anonymous identifier and subscription tier. RevenueCat's privacy policy: <a href="https://www.revenuecat.com/privacy" rel="noopener">https://www.revenuecat.com/privacy</a>.</li>
+  </ul>
+  <p>Lumen does <strong>not</strong> use any analytics, ad networks, A/B testing tools, crash reporters, or marketing attribution SDKs in v1.0.</p>
+
+  <h2>Your rights</h2>
+  <ul>
+    <li><strong>Export everything.</strong> Settings → Export gives you a complete copy of your meeting summaries, action items, and client list in a portable format. The export never touches our servers.</li>
+    <li><strong>Delete everything.</strong> Settings → Privacy → "Wipe Lumen" removes every meeting, transcript, action item, and client from your device. Because there is no server-side copy, there is nothing else to delete.</li>
+    <li><strong>Cancel your subscription.</strong> Through your App Store or Google Play subscription settings, at any time, without contacting us. The app continues to function in free mode after cancellation.</li>
+  </ul>
+
+  <h2>Recording laws</h2>
+  <p>Recording conversations is regulated differently around the world. Some jurisdictions require all parties to consent to being recorded; others require only one party. <strong>You are responsible for complying with the recording laws in your jurisdiction and for obtaining any required consent from meeting participants.</strong> Lumen provides the tools; you control how and when to use them.</p>
+
+  <h2>Children</h2>
+  <p>Lumen is not directed at children under 13 (or the equivalent minimum age in your jurisdiction). We do not knowingly collect data from children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If we ever add a feature that changes what data is collected — for example, turning on analytics or cloud-based transcription — we will update this page, update the App Store and Google Play privacy disclosures, and update the in-app Privacy screen in the same release. The most recent revision date is shown at the top of this page.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy or how Lumen handles data: <a href="mailto:support@masdineroventures.com">support@masdineroventures.com</a></p>
+
+  <p>Lumen AI is published by Mas Dinero Ventures LLC.</p>
+
+  <footer>
+    <a href="/">Home</a> · <a href="/support">Support</a> · <a href="mailto:support@masdineroventures.com">Contact</a>
+    <div style="margin-top:1rem;">© 2026 Mas Dinero Ventures LLC</div>
+  </footer>
+</div>
+</body>
+</html>
